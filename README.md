@@ -17,6 +17,20 @@ Optional tools used for convenience features (installed by default in Omarchy):
 - `xdg-utils` (`xdg-open`) — opens the mounted folder in the file manager.
 - `iproute2` (`ip`) — discovers local private subnets when using **Find PS5 on LAN**.
 
+## Installation
+
+Install and enable the plugin on the Omarchy bar:
+
+```bash
+omarchy plugin add https://github.com/jvlianodorneles/ps5-omarchy --enable
+```
+
+By default it is placed in the `right` bar section (or pass `--section <left|center|tray|right>`). To update later:
+
+```bash
+omarchy plugin update dorneles.ps5-mount
+```
+
 ## Features
 
 - **Bar icon & status**: Shows idle, active mounted (green badge), remote-offline warning (amber badge), busy/VFS-syncing pulse, and recent error states. Optional compact bar label (`showLabel`).
