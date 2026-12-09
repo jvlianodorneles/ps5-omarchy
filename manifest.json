@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "dorneles.ps5-mount",
+  "name": "PS5 Mount",
+  "version": "1.0.0",
+  "author": "dorneles",
+  "license": "MIT",
+  "description": "Mount and safely unmount PlayStation 5 FTP storage locally via rclone and FUSE3.",
+  "homepage": "https://github.com/jvlianodorneles/ps5-omarchy",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "PS5 Mount",
+    "description": "Mount and safely unmount PS5 remote FTP storage with saved profiles.",
+    "category": "Files",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showLabel": false,
+      "pollIntervalSec": 15
+    },
+    "schema": [
+      {
+        "key": "showLabel",
+        "type": "boolean",
+        "label": "Show text label",
+        "description": "Display a short mount status label next to the PS5 icon in the bar.",
+        "defaultValue": false
+      },
+      {
+        "key": "pollIntervalSec",
+        "type": "integer",
+        "label": "Mount check interval (seconds)",
+        "description": "How often to verify active FUSE mount state while mounted.",
+        "min": 5,
+        "max": 300,
+        "step": 5,
+        "defaultValue": 15
+      }
+    ]
+  }
+}
